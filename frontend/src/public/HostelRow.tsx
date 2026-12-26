@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import type { Hostel } from '../types';
-import { Badge, Photo, rupees } from '../components/ui';
+import { Badge, rupees, Unveil } from '../components/ui';
 
 export function FreeBeds({ hostel }: { hostel: Hostel }) {
   if (hostel.status === 'closed') return <Badge tone="bad">Closed for repairs</Badge>;
@@ -10,16 +10,16 @@ export function FreeBeds({ hostel }: { hostel: Hostel }) {
 
 export function HostelRow({ hostel: h }: { hostel: Hostel }) {
   return (
-    <article className="relative flex gap-4 border-t border-line py-5 sm:gap-6">
-      {h.photos[0]
-        ? <Photo src={h.photos[0]} alt="" className="h-28 w-28 shrink-0 rounded sm:w-44" sizes="180px" />
-        : <span aria-hidden className="h-28 w-28 shrink-0 rounded bg-wall sm:w-44" />}
-      <div className="min-w-0">
-        <h3><Link to={`/hostels/${h.slug}`} className="after:absolute after:inset-0 hover:text-shutter">{h.name}</Link></h3>
-        {h.nameHi && <p lang="hi" className="font-sign text-[1.1rem] text-ink-soft">{h.nameHi}</p>}
-        <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1"><FreeBeds hostel={h} /><span>{rupees(h.fees.annual)}{h.fees.annual > 0 && ' a year'}</span></div>
-        {h.reservedFor && <p className="mt-1 text-ink-soft">For {h.reservedFor} students</p>}
-      </div>
-    </article>
+    <Link to={`/hostels/${h.slug}`} className="group block">
+      {h.photos[0] ? <Unveil src={h.photos[0]} alt="" className="aspect-[3/2] w-full rounded-lg" sizes="(min-width:768px) 45vw, 100vw" /> : <span aria-hidden className="block aspect-[3/2] w-full rounded-lg bg-wall" />}
+      <span className="mt-5 flex flex-wrap items-start justify-between gap-x-6 gap-y-3">
+        <span>
+          <h2 className="!text-[clamp(1.7rem,2.6vw,2.5rem)] transition-[font-stretch] duration-500 [font-stretch:88%] group-hover:[font-stretch:108%]">{h.name}</h2>
+          {h.nameHi && <span lang="hi" className="mt-1.5 block text-[1.25rem] font-bold text-porch">{h.nameHi}</span>}
+        </span>
+        <span className="flex flex-wrap items-center gap-x-4 gap-y-1 sm:pt-1"><FreeBeds hostel={h} /><span className="font-semibold">{rupees(h.fees.annual)}{h.fees.annual > 0 && ' a year'}</span></span>
+      </span>
+      {h.reservedFor && <span className="mt-1 block text-ink-soft">For {h.reservedFor} students</span>}
+    </Link>
   );
 }

@@ -1,5 +1,5 @@
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
-import { cleanup, render, screen } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { MemoryRouter } from 'react-router-dom';
 import App from './App';
@@ -22,15 +22,15 @@ const user = { id: '1', name: 'Asha Jain', email: 'a@b.in', role: 'resident', ge
 const home = { status: 'applicant', answers: null, invoices: [], tickets: [], swaps: [], notices: [], application: null, room: null, dealbreakersLocked: false };
 
 test('a room is judged by its weakest pair, and dealbreakers win', () => {
-  const me = { sleep: 1, clean: 1, smokes: false, okSmoke: false };
-  expect(judge(me, [me, { ...me, sleep: 0 }]).score).toBe(40);
+  const me = { sleep: 1, clean: 1, noise: 0, smokes: false, okSmoke: false };
+  expect(judge(me, [me, { ...me, sleep: 0 }]).score).toBe(58);
   expect(judge(me, [me, { ...me, smokes: true }]).score).toBeNull();
 });
 
 test('the front page demo reacts to answers', async () => {
   show(<Facade />);
   const before = screen.getByText(/rooms suit you/).textContent;
-  await userEvent.click(screen.getByRole('radio', { name: 'Early' }));
+  fireEvent.change(screen.getByRole('slider', { name: 'When you sleep' }), { target: { value: '1' } });
   expect(screen.getByText(/rooms suit you/).textContent).not.toBe(before);
 });
 

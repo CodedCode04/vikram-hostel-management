@@ -18,7 +18,7 @@ async function shrink(file: File): Promise<string> {
 export default function Apply() {
   const { slug } = useParams();
   const query = useGet<{ hostel: HostelDetail }>(`/public/hostels/${slug}`);
-  return <div className="page max-w-3xl py-10"><Load query={query}>{({ hostel }) => <Form h={hostel} />}</Load></div>;
+  return <div className="page max-w-3xl pb-24 pt-32"><Load query={query}>{({ hostel }) => <Form h={hostel} />}</Load></div>;
 }
 
 function PhotoField({ label, hint, onPick }: { label: string; hint: string; onPick: (data: string | null) => void }) {
@@ -62,7 +62,7 @@ function Form({ h }: { h: HostelDetail }) {
         <PhotoField label="Photo of your address proof" hint="Voter ID, electricity bill or Aadhaar. If you use Aadhaar, cover the first 8 digits." onPick={setAddressProof} />
         <p className="max-w-prose text-ink-soft">Only the warden of {h.name} and the chief warden can open these photos. They are deleted as soon as a decision is made.</p>
         <p className="max-w-prose rounded-lg bg-wall-tint p-5">{annual || deposit ? <><strong>Nothing to pay now.</strong> If you are approved you’ll get {annual ? `a bill for the ${rupees(annual)} hostel fee` : ''}{annual && deposit ? ' and ' : ''}{deposit ? `${annual ? '' : 'a bill for '}a ${rupees(deposit)} refundable deposit` : ''}, due in 14 days.</> : 'This hostel has no fee.'}</p>
-        <button className="btn btn-main" disabled={!category || !idProof || !addressProof || send.isPending}>{send.isPending ? 'Sending…' : 'Send application'}</button>
+        <button className="btn btn-porch btn-big" disabled={!category || !idProof || !addressProof || send.isPending}>{send.isPending ? 'Sending…' : 'Send application'}</button>
       </form>
     </>
   );

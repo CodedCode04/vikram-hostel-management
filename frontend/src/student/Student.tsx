@@ -1,10 +1,11 @@
 import type React from 'react';
-import { useState } from 'react';
+import { useEffect, useState, type CSSProperties, type ReactNode } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { useGet, useSend } from '../api';
 import { Password } from '../components/Password';
 import { useMe } from '../auth';
 import { PortalLayout } from '../components/Layout';
+import { BIG, Scene, Window, type SceneName } from '../components/Window';
 import { Badge, day, Empty, Field, Load, PageTitle, Reasons, rupees, Score, type Tone } from '../components/ui';
 import type { Answers, Invoice, Notice, Status, Swap, Ticket } from '../types';
 import Lifestyle from './Lifestyle';
@@ -40,6 +41,18 @@ export default function Student() {
   );
 }
 
+/** The student's own window. It opens a little further with every step towards a room. */
+function MyWindow({ scene, ajar, children }: { scene: SceneName; ajar: number; children: ReactNode }) {
+  const [open, setOpen] = useState(false);
+  useEffect(() => { const t = setTimeout(() => setOpen(true), 200); return () => clearTimeout(t); }, []);
+  return (
+    <div className="grid items-center gap-10 rounded-lg bg-wall p-6 sm:grid-cols-[1fr_auto] sm:p-10 [&_h1]:text-porch-dark">
+      <div className="[&>div:first-child]:mb-7">{children}</div>
+      <div aria-hidden className="hidden w-[min(18vw,13rem)] pb-4 sm:block"><Window open={open} lit style={{ ...BIG, '--ajar': ajar } as CSSProperties}><Scene name={scene} /></Window></div>
+    </div>
+  );
+}
+
 function Home({ d, name }: { d: HomeData; name: string }) {
   const send = useSend();
   const app = d.application;
@@ -47,14 +60,14 @@ function Home({ d, name }: { d: HomeData; name: string }) {
   if (d.room) {
     now = (
       <section>
-        <PageTitle title={`Room ${d.room.number}`}>{d.room.floor === 0 ? 'Ground floor' : `Floor ${d.room.floor}`}, {d.room.mates.length ? `shared with ${d.room.mates.length === 1 ? 'one person' : `${d.room.mates.length} people`}` : d.room.capacity === 1 ? 'a room of your own' : 'nobody else has moved in yet'}.</PageTitle>
-        <ul className="divide-y divide-line border-y border-line">
+        <MyWindow scene={d.room.mates.length ? 'roommates' : 'reader'} ajar={1}><PageTitle title={`Room ${d.room.number}`}>{d.room.floor === 0 ? 'Ground floor' : `Floor ${d.room.floor}`}, {d.room.mates.length ? `shared with ${d.room.mates.length === 1 ? 'one person' : `${d.room.mates.length} people`}` : d.room.capacity === 1 ? 'a room of your own' : 'nobody else has moved in yet'}.</PageTitle></MyWindow>
+        <ul className="mt-8 divide-y divide-line">
           {d.room.mates.map((m) => (
             <li key={m.id} className="grid gap-x-8 gap-y-4 py-6 md:grid-cols-[1fr_1fr_15rem]">
               <div><div className="flex flex-wrap items-center gap-3"><h3>{m.name}</h3>{m.score !== null && <Score value={m.score} />}</div><p className="text-ink-soft">{m.course}</p>{m.phone && <a className="link" href={`tel:${m.phone.replace(/\s/g, '')}`}>{m.phone}</a>}</div>
               <Reasons tags={m.tags} cautions={m.cautions} />
               <fieldset><legend className="mb-1 font-semibold">How is it going?</legend>
-                <div className="flex gap-1">{[1, 2, 3, 4, 5].map((n) => <button key={n} aria-label={`${n} out of 5`} aria-pressed={m.myRating === n} disabled={send.isPending} onClick={() => send.mutate({ path: '/resident/ratings', body: { userId: m.id, rating: n }, done: 'Rating saved. Only the hostel office can see it.' })} className="h-11 w-11 rounded border border-line-strong bg-white font-semibold hover:border-shutter aria-pressed:bg-shutter aria-pressed:text-white">{n}</button>)}</div>
+                <div className="flex gap-1">{[1, 2, 3, 4, 5].map((n) => <button key={n} aria-label={`${n} out of 5`} aria-pressed={m.myRating === n} disabled={send.isPending} onClick={() => send.mutate({ path: '/resident/ratings', body: { userId: m.id, rating: n }, done: 'Rating saved. Only the hostel office can see it.' })} className="h-11 w-11 rounded border-2 border-line-strong bg-white font-bold transition-[transform,background-color] hover:border-ink active:scale-90 aria-pressed:border-shutter aria-pressed:bg-shutter aria-pressed:text-white">{n}</button>)}</div>
                 <p className="mt-1 text-[0.95rem] text-ink-soft">1 is awful, 5 is great. Private.</p>
               </fieldset>
             </li>
@@ -66,12 +79,12 @@ function Home({ d, name }: { d: HomeData; name: string }) {
     );
   } else if (d.status === 'seeking_room') {
     now = d.answers
-      ? <><PageTitle title={`You’re approved, ${name}`}>The warden will give you a room soon. Meanwhile, look at who you match with.</PageTitle><Link className="btn btn-main" to="/me/matches">See your matches</Link></>
-      : <><PageTitle title={`You’re approved, ${name}`}>One thing left: tell us how you live. You can’t be given a room until this is done.</PageTitle><Link className="btn btn-main" to="/me/lifestyle">Answer the questions</Link></>;
+      ? <MyWindow scene="beds" ajar={0.7}><PageTitle title={`You’re approved, ${name}`}>The warden will give you a room soon. Meanwhile, look at who you match with.</PageTitle><Link className="btn btn-main" to="/me/matches">See your matches</Link></MyWindow>
+      : <MyWindow scene="beds" ajar={0.5}><PageTitle title={`You’re approved, ${name}`}>One thing left: tell us how you live. You can’t be given a room until this is done.</PageTitle><Link className="btn btn-main" to="/me/lifestyle">Answer the questions</Link></MyWindow>;
   } else if (app?.status === 'pending') {
-    now = <><PageTitle title="Your application is with the warden">You applied to {app.hostelId.name} on {day(app.createdAt)}. You can fill in your lifestyle answers while you wait.</PageTitle><div className="flex flex-wrap gap-3">{!d.answers && <Link className="btn btn-main" to="/me/lifestyle">Answer the questions</Link>}<button className="btn btn-plain" disabled={send.isPending} onClick={() => { if (window.confirm('Withdraw this application?')) send.mutate({ path: '/resident/application', method: 'DELETE', done: 'Application withdrawn' }); }}>Withdraw application</button></div></>;
+    now = <MyWindow scene="board" ajar={0.3}><PageTitle title="Your application is with the warden">You applied to {app.hostelId.name} on {day(app.createdAt)}. You can fill in your lifestyle answers while you wait.</PageTitle><div className="flex flex-wrap gap-3">{!d.answers && <Link className="btn btn-main" to="/me/lifestyle">Answer the questions</Link>}<button className="btn btn-plain" disabled={send.isPending} onClick={() => { if (window.confirm('Withdraw this application?')) send.mutate({ path: '/resident/application', method: 'DELETE', done: 'Application withdrawn' }); }}>Withdraw application</button></div></MyWindow>;
   } else {
-    now = <><PageTitle title={`Welcome, ${name}`}>{app?.status === 'rejected' ? <>{app.hostelId.name} did not accept your application{app.note ? `: ${app.note}` : '.'} You can apply to another hostel.</> : 'You don’t have a hostel yet. Check which ones you qualify for, then apply.'}</PageTitle><div className="flex flex-wrap gap-3"><Link className="btn btn-main" to="/eligibility">Check if you qualify</Link><Link className="btn btn-plain" to="/hostels">See the hostels</Link></div></>;
+    now = <MyWindow scene="key" ajar={0.2}><PageTitle title={`Welcome, ${name}`}>{app?.status === 'rejected' ? <>{app.hostelId.name} did not accept your application{app.note ? `: ${app.note}` : '.'} You can apply to another hostel.</> : 'You don’t have a hostel yet. Check which ones you qualify for, then apply.'}</PageTitle><div className="flex flex-wrap gap-3"><Link className="btn btn-main" to="/eligibility">Check if you qualify</Link><Link className="btn btn-plain" to="/hostels">See the hostels</Link></div></MyWindow>;
   }
   return (
     <>
@@ -93,7 +106,7 @@ function Bills({ invoices }: { invoices: Invoice[] }) {
           {invoices.map((i) => (
             <li key={i._id} className="flex flex-wrap items-center justify-between gap-4 py-5">
               <div><p className="font-semibold">{i.title}</p><p className="text-ink-soft">{i.status === 'paid' ? `Paid${i.paidAt ? ` on ${day(i.paidAt)}` : ''}` : i.status === 'due' || i.status === 'submitted' ? `Due by ${day(i.dueOn)}` : ''}{i.paymentRef && i.status !== 'due' && `${i.status === 'cancelled' || i.status === 'refunded' ? 'Reference' : ', reference'} ${i.paymentRef}`}</p>{i.note && <p className={i.status === 'due' ? 'font-semibold text-porch' : ''}>Hostel office: {i.note}</p>}</div>
-              <div className="flex flex-wrap items-center gap-4"><span className="font-semibold tabular-nums">{rupees(i.amount)}</span><Badge tone={BILL[i.status][0]}>{BILL[i.status][1]}</Badge>
+              <div className="flex flex-wrap items-center gap-4"><span className="text-[1.6rem] font-extrabold tabular-nums tracking-tight">{rupees(i.amount)}</span><Badge tone={BILL[i.status][0]}>{BILL[i.status][1]}</Badge>
                 {(i.status === 'due' || i.status === 'submitted') && <form className="flex gap-2" onSubmit={(e) => { e.preventDefault(); send.mutate({ path: `/resident/invoices/${i._id}/pay`, body: Object.fromEntries(new FormData(e.currentTarget)), done: 'Reference sent to the office' }); }}><input name="paymentRef" required maxLength={60} aria-label={`Payment reference for ${i.title}`} placeholder="Payment reference" defaultValue={i.status === 'submitted' ? i.paymentRef : ''} className="input w-44" /><button className={`btn ${i.status === 'due' ? 'btn-main' : 'btn-plain'}`} disabled={send.isPending}>{i.status === 'due' ? 'Send' : 'Correct'}</button></form>}
               </div>
             </li>

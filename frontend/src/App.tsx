@@ -1,31 +1,37 @@
-import { lazy, Suspense } from 'react';
+import { lazy, Suspense, useEffect, type ComponentType } from 'react';
 import { Link, Route, Routes } from 'react-router-dom';
 import { Need } from './auth';
 import { PublicLayout } from './components/Layout';
+import { Stage } from './components/Stage';
 import { Loading } from './components/ui';
 import Home from './public/Home';
 
-const Hostels = lazy(() => import('./public/Hostels'));
-const HostelPage = lazy(() => import('./public/HostelPage'));
-const Info = lazy(() => import('./public/Info'));
-const Eligibility = lazy(() => import('./public/Eligibility'));
-const Account = lazy(() => import('./public/Account'));
-const Apply = lazy(() => import('./student/Apply'));
+const early: (() => Promise<unknown>)[] = [];
+/** Public pages are fetched once the browser is idle, so the shutters never open on an empty room. */
+function page<T extends ComponentType<any>>(load: () => Promise<{ default: T }>) { early.push(load); return lazy(load); }
+
+const Hostels = page(() => import('./public/Hostels'));
+const HostelPage = page(() => import('./public/HostelPage'));
+const Info = page(() => import('./public/Info'));
+const Eligibility = page(() => import('./public/Eligibility'));
+const Account = page(() => import('./public/Account'));
+const Apply = page(() => import('./student/Apply'));
 const Student = lazy(() => import('./student/Student'));
 const Warden = lazy(() => import('./warden/Warden'));
 const Admin = lazy(() => import('./admin/Admin'));
 
 const NotFound = () => (
-  <div className="page py-20">
-    <h1>No room at this address</h1>
+  <div className="page pb-24 pt-40">
+    <h1 className="settle">No room at this address</h1>
     <p className="mt-4">The page may have moved. <Link className="link" to="/">Go to the front page</Link></p>
   </div>
 );
 
 export default function App() {
+  useEffect(() => { const t = setTimeout(() => early.forEach((load) => load().catch(() => {})), 1200); return () => clearTimeout(t); }, []);
   return (
-    <Suspense fallback={<Loading />}>
-      <Routes>
+    <Stage>{(location) => <Suspense fallback={<Loading />}>
+      <Routes location={location}>
         <Route element={<PublicLayout />}>
           <Route index element={<Home />} />
           <Route path="hostels" element={<Hostels />} />
@@ -45,6 +51,6 @@ export default function App() {
         <Route path="admin/:section?" element={<Need role="super_admin"><Admin /></Need>} />
         <Route path="admin/hostel/:hostelId/:section?" element={<Need role="super_admin"><Warden /></Need>} />
       </Routes>
-    </Suspense>
+    </Suspense>}</Stage>
   );
 }

@@ -1,21 +1,22 @@
-/** Colours are taken from the hostel buildings: pink walls, oxblood porches, teal shutters, neem trees. */
+/** Colours are taken from the hostel buildings: pink walls, oxblood porches, teal shutters, and lamplight in the windows. */
 export default {
   content: ['./index.html', './src/**/*.{ts,tsx}'],
   theme: {
     colors: {
       transparent: 'transparent', current: 'currentColor', white: '#ffffff',
-      wall: { DEFAULT: '#f0a79c', deep: '#dd8b7f', tint: '#fbe9e5' },
-      porch: { DEFAULT: '#a12a2a', dark: '#7f1d20', tint: '#f8e4e2' },
-      shutter: { DEFAULT: '#1e5450', dark: '#143b39', light: '#3d7d77', tint: '#dfecea' },
-      ink: { DEFAULT: '#17302f', soft: '#506462' },
-      lime: '#f5f7f6',
-      line: { DEFAULT: '#d6dfdd', strong: '#8fa3a0' },
-      neem: { DEFAULT: '#38743a', tint: '#e3efe1' },
-      sun: { DEFAULT: '#8a5a00', mark: '#d1930f', tint: '#fbefd3' },
-      night: '#0f2b2a',
+      wall: { DEFAULT: '#f2a498', deep: '#dc8377', tint: '#fbe3de' },
+      porch: { DEFAULT: '#9c2227', dark: '#6f151b', tint: '#f9e1df' },
+      shutter: { DEFAULT: '#14544f', dark: '#0c3634', light: '#2f7a73', tint: '#d9ebe8' },
+      lamp: { DEFAULT: '#ffd36e', tint: '#fff0c9' },
+      ink: { DEFAULT: '#142b2a', soft: '#4a5f5d' },
+      lime: '#fdf6f4',
+      line: { DEFAULT: '#e8d5d0', strong: '#92918e' },
+      neem: { DEFAULT: '#2c6b35', tint: '#dff0dc' },
+      sun: { DEFAULT: '#805300', mark: '#d1930f', tint: '#fff0c9' },
+      night: '#0a2625',
     },
-    fontFamily: { sans: ['Mukta', 'system-ui', 'sans-serif'], sign: ['Khand', 'Mukta', 'sans-serif'] },
-    borderRadius: { none: '0', sm: '3px', DEFAULT: '6px', lg: '10px', full: '9999px' },
-    extend: { maxWidth: { page: '76rem' } },
+    fontFamily: { sans: ['"Anek Variable"', '"Anek Devanagari"', 'system-ui', 'sans-serif'] },
+    borderRadius: { none: '0', sm: '4px', DEFAULT: '8px', lg: '14px', full: '9999px' },
+    extend: { maxWidth: { page: '104rem' } },
   },
 };

@@ -167,10 +167,16 @@ async function seedDemo(password) {
   await User.updateOne({ _id: resident._id }, { $set: { email: 'resident@demo.hostel' } });
 }
 
+/** Local development only. A marker stays while the data is being made, so an interrupted start is redone, not kept half finished. */
 async function seedIfEmpty() {
-  if (await Hostel.estimatedDocumentCount()) return;
+  const marker = mongoose.connection.collection('seeding');
+  if (await marker.countDocuments()) await mongoose.connection.dropDatabase();
+  else if (await Hostel.estimatedDocumentCount()) return;
+  await marker.insertOne({ startedAt: new Date() });
+  await Promise.all(Object.values(mongoose.models).map((m) => m.createIndexes())); // dropping the database dropped these too
   console.log('Empty database: creating the demo hostels...');
   await seedDemo(DEMO_PASSWORD);
+  await marker.drop();
   console.log(`Demo logins (password "${DEMO_PASSWORD}"): student@demo.hostel, resident@demo.hostel, warden.sandipini@demo.hostel, admin@demo.hostel`);
 }
 
