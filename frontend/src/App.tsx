@@ -1,121 +1,50 @@
-import React, { useState, useEffect } from 'react';
-import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
-import { Toaster } from 'react-hot-toast';
+import { lazy, Suspense } from 'react';
+import { Link, Route, Routes } from 'react-router-dom';
+import { Need } from './auth';
+import { PublicLayout } from './components/Layout';
+import { Loading } from './components/ui';
+import Home from './public/Home';
 
-// Components
-import LoadingScreen from './components/LoadingScreen';
-import Navbar from './components/Navbar';
-import HomePage from './pages/HomePage';
-import HostelsPage from './pages/HostelsPage';
-import HostelDetailPage from './pages/HostelDetailPage';
-import RoomDetailPage from './pages/RoomDetailPage';
-import LoginPage from './pages/LoginPage';
-import RegisterPage from './pages/RegisterPage';
-import AdminDashboard from './pages/AdminDashboard';
-import AdminPanel from './pages/AdminPanel';
-import StudentDashboard from './pages/StudentDashboard';
-import MessPage from './pages/MessPage';
-import EligibilityPage from './pages/EligibilityPage';
-import NewsPage from './pages/NewsPage';
-import AboutPage from './pages/AboutPage';
-import ContactPage from './pages/ContactPage';
+const Hostels = lazy(() => import('./public/Hostels'));
+const HostelPage = lazy(() => import('./public/HostelPage'));
+const Info = lazy(() => import('./public/Info'));
+const Eligibility = lazy(() => import('./public/Eligibility'));
+const Account = lazy(() => import('./public/Account'));
+const Apply = lazy(() => import('./student/Apply'));
+const Student = lazy(() => import('./student/Student'));
+const Warden = lazy(() => import('./warden/Warden'));
+const Admin = lazy(() => import('./admin/Admin'));
 
-// Context
-import { AuthProvider, useAuth } from './context/AuthContext';
+const NotFound = () => (
+  <div className="page py-20">
+    <h1>No room at this address</h1>
+    <p className="mt-4">The page may have moved. <Link className="link" to="/">Go to the front page</Link></p>
+  </div>
+);
 
-// Protected route component for eligibility page
-const ProtectedEligibilityRoute: React.FC = () => {
-  const { user } = useAuth();
-  
-  // If user is admin, redirect to admin panel
-  if (user?.role === 'admin') {
-    return <Navigate to="/admin-panel" replace />;
-  }
-  
-  // For non-admin users (or no user), show eligibility page
-  return <EligibilityPage />;
-};
-
-function App() {
-  const [loading, setLoading] = useState(true);
-  const [showLogin, setShowLogin] = useState(false);
-  const [showRegister, setShowRegister] = useState(false);
-
-  const handleSwitchToRegister = () => {
-    setShowLogin(false);
-    setShowRegister(true);
-  };
-
-  const handleSwitchToLogin = () => {
-    setShowRegister(false);
-    setShowLogin(true);
-  };
-
-  useEffect(() => {
-    // Simulate loading time
-    const timer = setTimeout(() => {
-      setLoading(false);
-    }, 3000);
-
-    return () => clearTimeout(timer);
-  }, []);
-
-  if (loading) {
-    return <LoadingScreen />;
-  }
-
+export default function App() {
   return (
-    <AuthProvider>
-      <Router>
-        <div className="App min-h-screen bg-gray-50">
-          <Navbar 
-            onLoginClick={() => setShowLogin(true)} 
-            onRegisterClick={() => setShowRegister(true)}
-          />
-          
-          <Routes>
-            <Route path="/" element={<HomePage />} />
-            <Route path="/hostels" element={<HostelsPage />} />
-            <Route path="/hostel/:id" element={<HostelDetailPage />} />
-            <Route path="/hostel/:id/room/:roomId" element={<RoomDetailPage />} />
-            <Route path="/mess" element={<MessPage />} />
-            <Route path="/eligibility" element={<ProtectedEligibilityRoute />} />
-            <Route path="/news" element={<NewsPage />} />
-            <Route path="/about" element={<AboutPage />} />
-            <Route path="/contact" element={<ContactPage />} />
-            <Route path="/admin" element={<AdminDashboard />} />
-            <Route path="/admin-panel" element={<AdminPanel />} />
-            <Route path="/student-dashboard" element={<StudentDashboard />} />
-          </Routes>
-
-          {showLogin && (
-            <LoginPage 
-              onClose={() => setShowLogin(false)} 
-              onSwitchToRegister={handleSwitchToRegister}
-            />
-          )}
-
-          {showRegister && (
-            <RegisterPage 
-              onClose={() => setShowRegister(false)} 
-              onSwitchToLogin={handleSwitchToLogin}
-            />
-          )}
-
-          <Toaster 
-            position="top-right"
-            toastOptions={{
-              duration: 4000,
-              style: {
-                background: '#333',
-                color: '#fff',
-              },
-            }}
-          />
-        </div>
-      </Router>
-    </AuthProvider>
+    <Suspense fallback={<Loading />}>
+      <Routes>
+        <Route element={<PublicLayout />}>
+          <Route index element={<Home />} />
+          <Route path="hostels" element={<Hostels />} />
+          <Route path="hostels/:slug" element={<HostelPage />} />
+          <Route path="hostels/:slug/apply" element={<Need role="resident"><Apply /></Need>} />
+          <Route path="mess" element={<Info page="mess" />} />
+          <Route path="notices" element={<Info page="notices" />} />
+          <Route path="about" element={<Info page="about" />} />
+          <Route path="contact" element={<Info page="contact" />} />
+          <Route path="eligibility" element={<Eligibility />} />
+          <Route path="sign-in" element={<Account mode="sign-in" />} />
+          <Route path="register" element={<Account mode="register" />} />
+          <Route path="*" element={<NotFound />} />
+        </Route>
+        <Route path="me/:section?" element={<Need role="resident"><Student /></Need>} />
+        <Route path="warden/:section?" element={<Need role="warden"><Warden /></Need>} />
+        <Route path="admin/:section?" element={<Need role="super_admin"><Admin /></Need>} />
+        <Route path="admin/hostel/:hostelId/:section?" element={<Need role="super_admin"><Warden /></Need>} />
+      </Routes>
+    </Suspense>
   );
 }
-
-export default App;

@@ -1,0 +1,1791 @@
+{
+ "weights": {
+  "sleep": 0.3,
+  "workShift": 0.25,
+  "workHours": 0.15,
+  "cleanliness": 0.2,
+  "noise": 0.2,
+  "sports": 0.1
+ },
+ "cases": [
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": true,
+     "drinks": true,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 1,
+     "shiftScore": 0,
+     "workHoursNorm": 1.0,
+     "cleanlinessNorm": 1.0,
+     "noiseScore": 0,
+     "sports": [
+      "cricket",
+      "gym",
+      "music"
+     ]
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": false,
+     "drinks": true,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 1,
+     "shiftScore": 1,
+     "workHoursNorm": 0.8,
+     "cleanlinessNorm": 0.75,
+     "noiseScore": 0,
+     "sports": [
+      "music",
+      "cricket",
+      "gym"
+     ]
+    }
+   },
+   "allowed": true,
+   "score": 72.5
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": true,
+     "drinks": true,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 0,
+     "workHoursNorm": 0.1,
+     "cleanlinessNorm": 0.75,
+     "noiseScore": 0,
+     "sports": [
+      "music",
+      "gym"
+     ]
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": true,
+     "drinks": false,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 0,
+     "workHoursNorm": 0.8,
+     "cleanlinessNorm": 0.5,
+     "noiseScore": 1,
+     "sports": [
+      "chess",
+      "music"
+     ]
+    }
+   },
+   "allowed": true,
+   "score": 64.8611111111111
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0,
+     "shiftScore": 0,
+     "workHoursNorm": 0.6,
+     "cleanlinessNorm": 0.5,
+     "noiseScore": 0.5,
+     "sports": [
+      "chess",
+      "gym"
+     ]
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0,
+     "shiftScore": 1,
+     "workHoursNorm": 1.0,
+     "cleanlinessNorm": 0.25,
+     "noiseScore": 1,
+     "sports": [
+      "chess"
+     ]
+    }
+   },
+   "allowed": false,
+   "score": 57.49999999999999
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": true,
+     "drinks": false,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0,
+     "shiftScore": 1,
+     "workHoursNorm": 0.5,
+     "cleanlinessNorm": 0.0,
+     "noiseScore": 0,
+     "sports": []
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": false,
+     "drinks": true,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 1,
+     "shiftScore": 1,
+     "workHoursNorm": 0.5,
+     "cleanlinessNorm": 0.25,
+     "noiseScore": 1,
+     "sports": [
+      "gym",
+      "music",
+      "chess"
+     ]
+    }
+   },
+   "allowed": false,
+   "score": 45.83333333333333
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": true,
+     "drinks": false,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 1,
+     "shiftScore": 1,
+     "workHoursNorm": 0.6,
+     "cleanlinessNorm": 1.0,
+     "noiseScore": 0.5,
+     "sports": [
+      "chess",
+      "cricket"
+     ]
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": true,
+     "drinks": true,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 1,
+     "shiftScore": 0,
+     "workHoursNorm": 1.0,
+     "cleanlinessNorm": 0.75,
+     "noiseScore": 1,
+     "sports": []
+    }
+   },
+   "allowed": false,
+   "score": 53.33333333333332
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 1,
+     "shiftScore": 0,
+     "workHoursNorm": 1.0,
+     "cleanlinessNorm": 0.0,
+     "noiseScore": 1,
+     "sports": [
+      "music",
+      "cricket"
+     ]
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": true,
+     "drinks": true,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 1,
+     "shiftScore": 0.5,
+     "workHoursNorm": 0.8,
+     "cleanlinessNorm": 0.25,
+     "noiseScore": 1,
+     "sports": []
+    }
+   },
+   "allowed": false,
+   "score": 74.58333333333333
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": true,
+     "drinks": false,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0,
+     "shiftScore": 0.5,
+     "workHoursNorm": 0.2,
+     "cleanlinessNorm": 1.0,
+     "noiseScore": 1,
+     "sports": []
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": false,
+     "drinks": true,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 0,
+     "workHoursNorm": 0.0,
+     "cleanlinessNorm": 0.25,
+     "noiseScore": 1,
+     "sports": []
+    }
+   },
+   "allowed": false,
+   "score": 58.63636363636364
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": false,
+     "drinks": true,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0,
+     "shiftScore": 0,
+     "workHoursNorm": 1.0,
+     "cleanlinessNorm": 0.75,
+     "noiseScore": 1,
+     "sports": [
+      "music"
+     ]
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 1,
+     "shiftScore": 1,
+     "workHoursNorm": 0.3,
+     "cleanlinessNorm": 0.5,
+     "noiseScore": 0.5,
+     "sports": [
+      "gym",
+      "music"
+     ]
+    }
+   },
+   "allowed": false,
+   "score": 28.749999999999996
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": true,
+     "drinks": true,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 1,
+     "shiftScore": 0,
+     "workHoursNorm": 0.9,
+     "cleanlinessNorm": 0.25,
+     "noiseScore": 0,
+     "sports": []
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": true,
+     "drinks": true,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 0,
+     "workHoursNorm": 0.8,
+     "cleanlinessNorm": 0.25,
+     "noiseScore": 0.5,
+     "sports": [
+      "chess",
+      "music",
+      "cricket"
+     ]
+    }
+   },
+   "allowed": true,
+   "score": 69.58333333333333
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 0.5,
+     "workHoursNorm": 0.3,
+     "cleanlinessNorm": 0.0,
+     "noiseScore": 0,
+     "sports": [
+      "music",
+      "chess",
+      "gym"
+     ]
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0,
+     "shiftScore": 0,
+     "workHoursNorm": 0.6,
+     "cleanlinessNorm": 0.5,
+     "noiseScore": 0,
+     "sports": [
+      "chess"
+     ]
+    }
+   },
+   "allowed": true,
+   "score": 59.444444444444436
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 0,
+     "shiftScore": 0,
+     "workHoursNorm": 0.7,
+     "cleanlinessNorm": 1.0,
+     "noiseScore": 0,
+     "sports": []
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": false,
+     "drinks": true,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 0,
+     "shiftScore": 0,
+     "workHoursNorm": 0.6,
+     "cleanlinessNorm": 0.75,
+     "noiseScore": 0.5,
+     "sports": [
+      "gym"
+     ]
+    }
+   },
+   "allowed": false,
+   "score": 77.91666666666667
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": true,
+     "drinks": true,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 0.5,
+     "workHoursNorm": 0.6,
+     "cleanlinessNorm": 1.0,
+     "noiseScore": 1,
+     "sports": [
+      "chess",
+      "cricket",
+      "gym"
+     ]
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": true,
+     "drinks": false,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 0,
+     "workHoursNorm": 0.0,
+     "cleanlinessNorm": 1.0,
+     "noiseScore": 0.5,
+     "sports": [
+      "cricket"
+     ]
+    }
+   },
+   "allowed": true,
+   "score": 68.19444444444444
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": true,
+     "drinks": true,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 1,
+     "shiftScore": 0,
+     "workHoursNorm": 0.6,
+     "cleanlinessNorm": 0.0,
+     "noiseScore": 1,
+     "sports": [
+      "cricket"
+     ]
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 0,
+     "workHoursNorm": 1.0,
+     "cleanlinessNorm": 0.5,
+     "noiseScore": 0,
+     "sports": [
+      "gym",
+      "cricket"
+     ]
+    }
+   },
+   "allowed": false,
+   "score": 53.33333333333332
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": true,
+     "drinks": true,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0,
+     "shiftScore": 0,
+     "workHoursNorm": 0.7,
+     "cleanlinessNorm": 1.0,
+     "noiseScore": 1,
+     "sports": []
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": true,
+     "drinks": true,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0,
+     "shiftScore": 0,
+     "workHoursNorm": 0.5,
+     "cleanlinessNorm": 0.5,
+     "noiseScore": 0,
+     "sports": [
+      "music",
+      "gym",
+      "cricket"
+     ]
+    }
+   },
+   "allowed": false,
+   "score": 64.16666666666666
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 0,
+     "shiftScore": 0.5,
+     "workHoursNorm": 0.1,
+     "cleanlinessNorm": 0.0,
+     "noiseScore": 1,
+     "sports": [
+      "music"
+     ]
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": true,
+     "drinks": true,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 1,
+     "workHoursNorm": 0.7,
+     "cleanlinessNorm": 0.5,
+     "noiseScore": 0,
+     "sports": []
+    }
+   },
+   "allowed": false,
+   "score": 36.24999999999999
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": false,
+     "drinks": true,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 0,
+     "shiftScore": 1,
+     "workHoursNorm": 0.4,
+     "cleanlinessNorm": 0.25,
+     "noiseScore": 1,
+     "sports": [
+      "gym",
+      "music",
+      "cricket"
+     ]
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 0,
+     "shiftScore": 0.5,
+     "workHoursNorm": 0.9,
+     "cleanlinessNorm": 1.0,
+     "noiseScore": 0,
+     "sports": [
+      "chess",
+      "cricket",
+      "gym"
+     ]
+    }
+   },
+   "allowed": false,
+   "score": 49.999999999999986
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 0,
+     "workHoursNorm": 1.0,
+     "cleanlinessNorm": 0.25,
+     "noiseScore": 1,
+     "sports": []
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 1,
+     "shiftScore": 0,
+     "workHoursNorm": 0.3,
+     "cleanlinessNorm": 0.25,
+     "noiseScore": 0,
+     "sports": [
+      "cricket",
+      "gym",
+      "chess"
+     ]
+    }
+   },
+   "allowed": false,
+   "score": 53.749999999999986
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0,
+     "shiftScore": 0.5,
+     "workHoursNorm": 0.2,
+     "cleanlinessNorm": 0.0,
+     "noiseScore": 0.5,
+     "sports": []
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": true,
+     "drinks": false,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 0,
+     "workHoursNorm": 0.3,
+     "cleanlinessNorm": 0.0,
+     "noiseScore": 1,
+     "sports": [
+      "gym"
+     ]
+    }
+   },
+   "allowed": true,
+   "score": 59.166666666666664
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 1,
+     "shiftScore": 1,
+     "workHoursNorm": 0.6,
+     "cleanlinessNorm": 1.0,
+     "noiseScore": 0.5,
+     "sports": []
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": false,
+     "drinks": true,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 0,
+     "workHoursNorm": 0.1,
+     "cleanlinessNorm": 1.0,
+     "noiseScore": 0.5,
+     "sports": [
+      "music",
+      "chess"
+     ]
+    }
+   },
+   "allowed": false,
+   "score": 52.083333333333336
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": false,
+     "drinks": true,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 0,
+     "workHoursNorm": 0.6,
+     "cleanlinessNorm": 0.0,
+     "noiseScore": 1,
+     "sports": [
+      "music"
+     ]
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 1,
+     "shiftScore": 0,
+     "workHoursNorm": 0.4,
+     "cleanlinessNorm": 1.0,
+     "noiseScore": 0.5,
+     "sports": [
+      "music",
+      "chess",
+      "gym"
+     ]
+    }
+   },
+   "allowed": false,
+   "score": 54.44444444444445
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": true,
+     "drinks": false,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 1,
+     "shiftScore": 0,
+     "workHoursNorm": 0.9,
+     "cleanlinessNorm": 1.0,
+     "noiseScore": 0.5,
+     "sports": [
+      "cricket",
+      "chess",
+      "music"
+     ]
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 0.5,
+     "workHoursNorm": 1.0,
+     "cleanlinessNorm": 0.25,
+     "noiseScore": 1,
+     "sports": [
+      "chess",
+      "music",
+      "cricket"
+     ]
+    }
+   },
+   "allowed": true,
+   "score": 54.99999999999999
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 0,
+     "shiftScore": 1,
+     "workHoursNorm": 0.4,
+     "cleanlinessNorm": 0.25,
+     "noiseScore": 0,
+     "sports": [
+      "cricket"
+     ]
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 0.5,
+     "workHoursNorm": 1.0,
+     "cleanlinessNorm": 1.0,
+     "noiseScore": 0,
+     "sports": [
+      "gym",
+      "chess",
+      "cricket"
+     ]
+    }
+   },
+   "allowed": false,
+   "score": 51.52777777777777
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0,
+     "shiftScore": 0.5,
+     "workHoursNorm": 0.3,
+     "cleanlinessNorm": 0.25,
+     "noiseScore": 1,
+     "sports": [
+      "cricket",
+      "music",
+      "gym"
+     ]
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": true,
+     "drinks": true,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 1,
+     "shiftScore": 1,
+     "workHoursNorm": 0.9,
+     "cleanlinessNorm": 0.5,
+     "noiseScore": 0.5,
+     "sports": [
+      "gym",
+      "cricket",
+      "chess"
+     ]
+    }
+   },
+   "allowed": false,
+   "score": 40.416666666666664
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 1,
+     "shiftScore": 0.5,
+     "workHoursNorm": 1.0,
+     "cleanlinessNorm": 0.25,
+     "noiseScore": 0.5,
+     "sports": [
+      "cricket",
+      "music",
+      "chess"
+     ]
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": true,
+     "drinks": false,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 0,
+     "shiftScore": 0,
+     "workHoursNorm": 0.6,
+     "cleanlinessNorm": 0.25,
+     "noiseScore": 1,
+     "sports": [
+      "cricket"
+     ]
+    }
+   },
+   "allowed": false,
+   "score": 45.69444444444445
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": true,
+     "drinks": false,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 0.5,
+     "workHoursNorm": 0.9,
+     "cleanlinessNorm": 0.0,
+     "noiseScore": 1,
+     "sports": [
+      "gym",
+      "cricket",
+      "chess"
+     ]
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": true,
+     "drinks": false,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 1,
+     "shiftScore": 1,
+     "workHoursNorm": 0.8,
+     "cleanlinessNorm": 1.0,
+     "noiseScore": 0,
+     "sports": [
+      "chess",
+      "gym",
+      "music"
+     ]
+    }
+   },
+   "allowed": true,
+   "score": 38.33333333333333
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": true,
+     "drinks": false,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 1,
+     "shiftScore": 0,
+     "workHoursNorm": 0.7,
+     "cleanlinessNorm": 0.25,
+     "noiseScore": 1,
+     "sports": []
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 0,
+     "workHoursNorm": 0.7,
+     "cleanlinessNorm": 0.25,
+     "noiseScore": 0,
+     "sports": [
+      "gym",
+      "chess"
+     ]
+    }
+   },
+   "allowed": true,
+   "score": 62.5
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": true,
+     "drinks": false,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 0.5,
+     "workHoursNorm": 0.1,
+     "cleanlinessNorm": 0.75,
+     "noiseScore": 0,
+     "sports": []
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": true,
+     "drinks": false,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 1,
+     "shiftScore": 0,
+     "workHoursNorm": 0.0,
+     "cleanlinessNorm": 0.25,
+     "noiseScore": 0,
+     "sports": []
+    }
+   },
+   "allowed": true,
+   "score": 64.54545454545455
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": true,
+     "drinks": false,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 0,
+     "shiftScore": 0.5,
+     "workHoursNorm": 0.4,
+     "cleanlinessNorm": 0.5,
+     "noiseScore": 0,
+     "sports": []
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": true,
+     "drinks": true,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 1,
+     "workHoursNorm": 1.0,
+     "cleanlinessNorm": 0.75,
+     "noiseScore": 0.5,
+     "sports": [
+      "cricket"
+     ]
+    }
+   },
+   "allowed": true,
+   "score": 48.74999999999999
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": false,
+     "drinks": true,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 1,
+     "workHoursNorm": 0.9,
+     "cleanlinessNorm": 0.0,
+     "noiseScore": 1,
+     "sports": []
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": false,
+     "drinks": true,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 0,
+     "workHoursNorm": 0.6,
+     "cleanlinessNorm": 0.75,
+     "noiseScore": 0,
+     "sports": [
+      "music",
+      "gym",
+      "chess"
+     ]
+    }
+   },
+   "allowed": false,
+   "score": 37.916666666666664
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 1,
+     "workHoursNorm": 0.8,
+     "cleanlinessNorm": 0.75,
+     "noiseScore": 0.5,
+     "sports": [
+      "music",
+      "chess",
+      "cricket"
+     ]
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": true,
+     "drinks": false,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 1,
+     "workHoursNorm": 0.9,
+     "cleanlinessNorm": 0.75,
+     "noiseScore": 0.5,
+     "sports": []
+    }
+   },
+   "allowed": true,
+   "score": 90.41666666666667
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": true,
+     "drinks": false,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 0.5,
+     "workHoursNorm": 0.4,
+     "cleanlinessNorm": 1.0,
+     "noiseScore": 1,
+     "sports": [
+      "cricket",
+      "music"
+     ]
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": true,
+     "drinks": false,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0,
+     "shiftScore": 1,
+     "workHoursNorm": 0.7,
+     "cleanlinessNorm": 0.75,
+     "noiseScore": 0.5,
+     "sports": []
+    }
+   },
+   "allowed": true,
+   "score": 52.5
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": true,
+     "drinks": false,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 1,
+     "shiftScore": 0.5,
+     "workHoursNorm": 0.7,
+     "cleanlinessNorm": 1.0,
+     "noiseScore": 1,
+     "sports": [
+      "gym",
+      "music"
+     ]
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": true,
+     "drinks": false,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 0,
+     "shiftScore": 0,
+     "workHoursNorm": 0.3,
+     "cleanlinessNorm": 0.5,
+     "noiseScore": 0,
+     "sports": [
+      "chess"
+     ]
+    }
+   },
+   "allowed": true,
+   "score": 26.249999999999996
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 1,
+     "shiftScore": 1,
+     "workHoursNorm": 0.4,
+     "cleanlinessNorm": 0.0,
+     "noiseScore": 0,
+     "sports": [
+      "chess",
+      "gym"
+     ]
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": true,
+     "drinks": false,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 0,
+     "shiftScore": 1,
+     "workHoursNorm": 0.4,
+     "cleanlinessNorm": 0.25,
+     "noiseScore": 1,
+     "sports": [
+      "cricket",
+      "gym",
+      "chess"
+     ]
+    }
+   },
+   "allowed": false,
+   "score": 51.388888888888886
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": false,
+     "drinks": true,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 0,
+     "workHoursNorm": 0.1,
+     "cleanlinessNorm": 0.75,
+     "noiseScore": 0.5,
+     "sports": []
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": false,
+     "drinks": true,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 0,
+     "workHoursNorm": 0.3,
+     "cleanlinessNorm": 0.0,
+     "noiseScore": 1,
+     "sports": [
+      "chess",
+      "music",
+      "gym"
+     ]
+    }
+   },
+   "allowed": false,
+   "score": 68.33333333333333
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 1,
+     "workHoursNorm": 0.9,
+     "cleanlinessNorm": 0.0,
+     "noiseScore": 1,
+     "sports": []
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": true,
+     "drinks": true,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0,
+     "shiftScore": 0,
+     "workHoursNorm": 0.2,
+     "cleanlinessNorm": 1.0,
+     "noiseScore": 0,
+     "sports": [
+      "cricket"
+     ]
+    }
+   },
+   "allowed": false,
+   "score": 16.249999999999986
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 1,
+     "workHoursNorm": 0.4,
+     "cleanlinessNorm": 0.75,
+     "noiseScore": 0,
+     "sports": [
+      "music"
+     ]
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 0,
+     "workHoursNorm": 0.8,
+     "cleanlinessNorm": 0.25,
+     "noiseScore": 1,
+     "sports": [
+      "music"
+     ]
+    }
+   },
+   "allowed": true,
+   "score": 49.16666666666667
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": true,
+     "drinks": true,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 1,
+     "shiftScore": 1,
+     "workHoursNorm": 0.4,
+     "cleanlinessNorm": 0.75,
+     "noiseScore": 0,
+     "sports": [
+      "music",
+      "gym",
+      "chess"
+     ]
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 0,
+     "shiftScore": 0.5,
+     "workHoursNorm": 0.5,
+     "cleanlinessNorm": 1.0,
+     "noiseScore": 0.5,
+     "sports": []
+    }
+   },
+   "allowed": true,
+   "score": 42.50000000000001
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0,
+     "shiftScore": 1,
+     "workHoursNorm": 0.4,
+     "cleanlinessNorm": 1.0,
+     "noiseScore": 0,
+     "sports": [
+      "gym"
+     ]
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": false,
+     "drinks": true,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 1,
+     "workHoursNorm": 0.7,
+     "cleanlinessNorm": 0.0,
+     "noiseScore": 0.5,
+     "sports": [
+      "gym",
+      "chess"
+     ]
+    }
+   },
+   "allowed": false,
+   "score": 54.58333333333333
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": true,
+     "acceptsSmoker": true,
+     "drinks": true,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 0.5,
+     "workHoursNorm": 1.0,
+     "cleanlinessNorm": 0.75,
+     "noiseScore": 1,
+     "sports": []
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": true,
+     "drinks": true,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 1,
+     "workHoursNorm": 0.0,
+     "cleanlinessNorm": 1.0,
+     "noiseScore": 0.5,
+     "sports": [
+      "cricket",
+      "gym",
+      "chess"
+     ]
+    }
+   },
+   "allowed": false,
+   "score": 56.25
+  },
+  {
+   "a": {
+    "id": "a",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": false,
+     "drinks": false,
+     "acceptsDrinker": true
+    },
+    "softProfile": {
+     "sleepScore": 0.5,
+     "shiftScore": 1,
+     "workHoursNorm": 0.2,
+     "cleanlinessNorm": 0.5,
+     "noiseScore": 0.5,
+     "sports": [
+      "cricket",
+      "gym",
+      "music"
+     ]
+    }
+   },
+   "b": {
+    "id": "b",
+    "roomType": 0,
+    "hardConstraints": {
+     "smokes": false,
+     "acceptsSmoker": true,
+     "drinks": true,
+     "acceptsDrinker": false
+    },
+    "softProfile": {
+     "sleepScore": 0,
+     "shiftScore": 0,
+     "workHoursNorm": 0.7,
+     "cleanlinessNorm": 0.0,
+     "noiseScore": 1,
+     "sports": [
+      "gym"
+     ]
+    }
+   },
+   "allowed": true,
+   "score": 38.19444444444444
+  }
+ ]
+}
