@@ -69,7 +69,7 @@ export default function Allocate() {
               })}
             </ul>
           </section>
-          <div className="sticky bottom-0 mt-6 flex flex-wrap items-center gap-4 border-t border-line bg-lime py-4">
+          <div className="sticky bottom-0 mt-6 flex flex-wrap items-center gap-4 border-t border-line bg-cream py-4">
             <button className="btn btn-main" disabled={!count || commit.isPending} onClick={() => commit.mutate({ path: api('/allocate/commit'), body: { assignments: chosen.flatMap((r) => r.added.map((a) => ({ userId: a.id, roomId: r.id }))) } })}>{commit.isPending ? 'Giving out rooms…' : `Give ${count} students their rooms`}</button>
             <button className="btn btn-plain" onClick={() => setPlan(null)}>Discard plan</button>
           </div>

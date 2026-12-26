@@ -60,7 +60,7 @@ export function PublicLayout() {
   return (
     <div className="flex min-h-dvh flex-col">
       <SkipLink />
-      <header className={`fixed inset-x-0 top-0 z-40 transition-[transform,background-color,color] duration-300 focus-within:translate-y-0 ${bar.hidden && !open ? '-translate-y-full' : ''} ${light ? 'text-white' : ''} ${bar.solid && !open ? 'bg-lime' : ''}`}>
+      <header className={`fixed inset-x-0 top-0 z-40 transition-[transform,background-color,color] duration-300 focus-within:translate-y-0 ${bar.hidden && !open ? '-translate-y-full' : ''} ${light ? 'text-white' : ''} ${bar.solid && !open ? 'bg-cream' : ''}`}>
         <div className="flex items-center justify-between gap-6 px-5 py-4 sm:px-10 lg:px-[max(2.5rem,2.8vw)]">
           <Link to="/" className="flex items-center gap-3 text-[1.3rem] font-extrabold leading-none [font-stretch:112%]">
             <img src="/media/crest.webp" alt="" className="h-11 w-11 rounded-full bg-white object-cover" />University Hostels
@@ -79,7 +79,7 @@ export function PublicLayout() {
           </button>
         </div>
       </header>
-      {/* Phone menu: a teal shutter pulled down over the page. */}
+      {/* Phone menu: an indigo shutter pulled down over the page. */}
       <div id="menu" inert={!open} className={`no-bar fixed inset-0 z-30 flex flex-col justify-between gap-8 overflow-y-auto bg-shutter-dark px-5 pb-8 pt-24 text-white transition-[transform,visibility] duration-500 [transition-timing-function:cubic-bezier(.6,0,.15,1)] sm:px-10 xl:hidden ${open ? '' : 'invisible -translate-y-full'}`}>
         <nav aria-label="Main menu" className="flex flex-col">
           {LINKS.map(([to, label]) => <NavLink key={to} to={to} className={({ isActive }) => `border-b border-shutter-light py-2.5 text-[clamp(2.2rem,11vw,4rem)] font-bold leading-none tracking-tight transition-[font-stretch,color] duration-300 hover:[font-stretch:125%] ${isActive ? 'text-lamp [font-stretch:125%]' : ''}`}>{label}</NavLink>)}
@@ -135,7 +135,7 @@ export function PortalLayout({ title, subtitle, items, children, back }: { title
   return (
     <div className="min-h-dvh lg:grid lg:grid-cols-[17.5rem_1fr]">
       <SkipLink />
-      <header className="bg-shutter-dark text-white lg:sticky lg:top-0 lg:flex lg:h-dvh lg:flex-col">
+      <header className="bg-shutter text-white lg:sticky lg:top-0 lg:flex lg:h-dvh lg:flex-col">
         <div className="flex items-start justify-between gap-4 px-5 pb-4 pt-5 lg:px-7 lg:pb-8 lg:pt-8">
           <div>
             {back}
@@ -146,7 +146,7 @@ export function PortalLayout({ title, subtitle, items, children, back }: { title
         </div>
         <nav ref={nav} aria-label="Dashboard" className="no-bar relative flex gap-1 overflow-x-auto px-3 pb-3 lg:flex-1 lg:flex-col lg:overflow-y-auto lg:px-4">
           {items.map((i) => (
-            <NavLink key={i.to} to={i.to} end className={({ isActive }) => `relative flex shrink-0 items-center justify-between gap-3 whitespace-nowrap rounded px-4 py-2.5 font-semibold transition-colors ${isActive ? 'text-ink' : 'hover:bg-shutter'}`}>
+            <NavLink key={i.to} to={i.to} end className={({ isActive }) => `relative flex shrink-0 items-center justify-between gap-3 whitespace-nowrap rounded px-4 py-2.5 font-semibold transition-colors ${isActive ? 'text-ink' : 'hover:bg-shutter-dark'}`}>
               {({ isActive }) => <>
                 {isActive && <motion.span layoutId={pill} className="absolute inset-0 rounded bg-lamp" transition={{ type: 'spring', bounce: 0.15, visualDuration: 0.35 }} />}
                 <span className="relative">{i.label}</span>

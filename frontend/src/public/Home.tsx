@@ -64,7 +64,7 @@ function Road({ list }: { list: Hostel[] }) {
     window.scrollTo(0, section.current!.offsetTop + Math.min(extra, Math.max(0, e.currentTarget.offsetLeft - 80)));
   };
   return (
-    <section ref={section} aria-labelledby="road" className="bg-lime" style={extra ? { height: `calc(100vh + ${extra}px)` } : undefined}>
+    <section ref={section} aria-labelledby="road" className="bg-cream" style={extra ? { height: `calc(100vh + ${extra}px)` } : undefined}>
       <div className="flex flex-col justify-center gap-8 overflow-hidden py-20 lg:sticky lg:top-0 lg:h-screen lg:min-h-[40rem] lg:gap-[4vh] lg:py-0 lg:pt-16">
         <div className="page flex flex-wrap items-end justify-between gap-4"><h2 id="road" className="!text-[clamp(2.8rem,6vw,5.5rem)]">Eight hostels, one road</h2><Link to="/hostels" className="link text-[1.2rem]">Compare all of them</Link></div>
         <div className={`road no-bar pb-3 pt-1 ${extra ? 'overflow-hidden' : 'snap-x snap-mandatory overflow-x-auto scroll-px-5'}`}>

@@ -24,7 +24,7 @@ createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <QueryClientProvider client={client}>
       <MotionConfig reducedMotion="user"><BrowserRouter><App /></BrowserRouter></MotionConfig>
-      <Toaster position="bottom-center" toastOptions={{ style: { background: '#0a2625', color: '#fff', borderRadius: '8px', padding: '12px 18px', fontWeight: 600 } }} />
+      <Toaster position="bottom-center" toastOptions={{ style: { background: '#0a0e36', color: '#fff', borderRadius: '8px', padding: '12px 18px', fontWeight: 600 } }} />
     </QueryClientProvider>
   </StrictMode>,
 );

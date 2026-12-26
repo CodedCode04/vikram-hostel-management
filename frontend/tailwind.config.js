@@ -1,19 +1,25 @@
-/** Colours are taken from the hostel buildings: pink walls, oxblood porches, teal shutters, and lamplight in the windows. */
+/**
+ * Three brand colours, and everything else derived from them:
+ *   maroon #8b1f41  porch; its tint is the rose of the walls
+ *   indigo #1a237e  shutters; its shades are the text and the night
+ *   cream  #fdf6e3  the page; its deeper relative is the lamplight
+ * Green (neem) and amber (sun) only ever mean good and waiting.
+ */
 export default {
   content: ['./index.html', './src/**/*.{ts,tsx}'],
   theme: {
     colors: {
       transparent: 'transparent', current: 'currentColor', white: '#ffffff',
-      wall: { DEFAULT: '#f2a498', deep: '#dc8377', tint: '#fbe3de' },
-      porch: { DEFAULT: '#9c2227', dark: '#6f151b', tint: '#f9e1df' },
-      shutter: { DEFAULT: '#14544f', dark: '#0c3634', light: '#2f7a73', tint: '#d9ebe8' },
-      lamp: { DEFAULT: '#ffd36e', tint: '#fff0c9' },
-      ink: { DEFAULT: '#142b2a', soft: '#4a5f5d' },
-      lime: '#fdf6f4',
-      line: { DEFAULT: '#e8d5d0', strong: '#92918e' },
+      wall: { DEFAULT: '#e6acb8', deep: '#c97d90', tint: '#f8e3e3' },
+      porch: { DEFAULT: '#8b1f41', dark: '#64132d', tint: '#f8e1e6' },
+      shutter: { DEFAULT: '#1a237e', dark: '#10164f', light: '#4c56b3', tint: '#e2e4f5' },
+      lamp: { DEFAULT: '#f8d98a', tint: '#fcefc8' },
+      ink: { DEFAULT: '#15183a', soft: '#50536f' },
+      cream: '#fdf6e3',
+      line: { DEFAULT: '#e8dcc0', strong: '#8a8579' },
       neem: { DEFAULT: '#2c6b35', tint: '#dff0dc' },
-      sun: { DEFAULT: '#805300', mark: '#d1930f', tint: '#fff0c9' },
-      night: '#0a2625',
+      sun: { DEFAULT: '#7a4f00', mark: '#b57a00', tint: '#fcefc8' },
+      night: '#0a0e36',
     },
     fontFamily: { sans: ['"Anek Variable"', '"Anek Devanagari"', 'system-ui', 'sans-serif'] },
     borderRadius: { none: '0', sm: '4px', DEFAULT: '8px', lg: '14px', full: '9999px' },
