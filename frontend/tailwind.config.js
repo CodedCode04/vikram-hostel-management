@@ -1,63 +1,28 @@
-/** @type {import('tailwindcss').Config} */
-module.exports = {
-  content: [
-    "./src/**/*.{js,jsx,ts,tsx}",
-  ],
+/**
+ * Three brand colours, and everything else derived from them:
+ *   maroon #8b1f41  porch; its tint is the rose of the walls
+ *   indigo #1a237e  shutters; its shades are the text and the night
+ *   cream  #fdf6e3  the page; its deeper relative is the lamplight
+ * Green (neem) and amber (sun) only ever mean good and waiting.
+ */
+export default {
+  content: ['./index.html', './src/**/*.{ts,tsx}'],
   theme: {
-    extend: {
-      colors: {
-        primary: {
-          50: '#eff6ff',
-          100: '#dbeafe',
-          200: '#bfdbfe',
-          300: '#93c5fd',
-          400: '#60a5fa',
-          500: '#3b82f6',
-          600: '#1e40af', // Main primary color - Deep Blue
-          700: '#1d4ed8',
-          800: '#1e3a8a',
-          900: '#1e3a8a',
-        },
-        accent: {
-          50: '#fffbeb',
-          100: '#fef3c7',
-          200: '#fde68a',
-          300: '#fcd34d',
-          400: '#fbbf24',
-          500: '#f59e0b', // Main accent color - Gold
-          600: '#d97706',
-          700: '#b45309',
-          800: '#92400e',
-          900: '#78350f',
-        },
-        university: {
-          blue: '#1e40af',
-          gold: '#f59e0b',
-          darkBlue: '#1e3a8a',
-          lightGold: '#fbbf24',
-        }
-      },
-      fontFamily: {
-        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
-        serif: ['Georgia', 'serif'],
-      },
-      animation: {
-        'fade-in': 'fadeIn 0.5s ease-in-out',
-        'slide-up': 'slideUp 0.3s ease-out',
-        'pulse-slow': 'pulse 3s ease-in-out infinite',
-        'bounce-slow': 'bounce 2s ease-in-out infinite',
-      },
-      keyframes: {
-        fadeIn: {
-          '0%': { opacity: '0' },
-          '100%': { opacity: '1' },
-        },
-        slideUp: {
-          '0%': { transform: 'translateY(10px)', opacity: '0' },
-          '100%': { transform: 'translateY(0)', opacity: '1' },
-        },
-      },
+    colors: {
+      transparent: 'transparent', current: 'currentColor', white: '#ffffff',
+      wall: { DEFAULT: '#e6acb8', deep: '#c97d90', tint: '#f8e3e3' },
+      porch: { DEFAULT: '#8b1f41', dark: '#64132d', tint: '#f8e1e6' },
+      shutter: { DEFAULT: '#1a237e', dark: '#10164f', light: '#4c56b3', tint: '#e2e4f5' },
+      lamp: { DEFAULT: '#f8d98a', tint: '#fcefc8' },
+      ink: { DEFAULT: '#15183a', soft: '#50536f' },
+      cream: '#fdf6e3',
+      line: { DEFAULT: '#e8dcc0', strong: '#8a8579' },
+      neem: { DEFAULT: '#2c6b35', tint: '#dff0dc' },
+      sun: { DEFAULT: '#7a4f00', mark: '#b57a00', tint: '#fcefc8' },
+      night: '#0a0e36',
     },
+    fontFamily: { sans: ['"Anek Variable"', '"Anek Devanagari"', 'system-ui', 'sans-serif'] },
+    borderRadius: { none: '0', sm: '4px', DEFAULT: '8px', lg: '14px', full: '9999px' },
+    extend: { maxWidth: { page: '104rem' } },
   },
-  plugins: [],
-} 
+};

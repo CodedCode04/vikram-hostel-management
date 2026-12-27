@@ -1,0 +1,37 @@
+[
+  {
+    "title": "New Hostel Block Construction Started",
+    "body": "Construction of a new 300-capacity hostel block has begun near the main campus.",
+    "type": "announcement",
+    "important": true,
+    "date": "2025-07-01"
+  },
+  {
+    "title": "Mess Menu Updated for July",
+    "body": "New continental dishes added to the mess menu. Check out the updated weekly menu.",
+    "type": "mess",
+    "important": false,
+    "date": "2025-06-30"
+  },
+  {
+    "title": "Room Allotment for New Session",
+    "body": "Room allotment for the new academic session 2025-26 will begin from July 15th.",
+    "type": "admission",
+    "important": true,
+    "date": "2025-06-28"
+  },
+  {
+    "title": "Hostel Fee Payment Reminder",
+    "body": "All students are reminded to pay their hostel fees before July 10th to avoid late fees.",
+    "type": "payment",
+    "important": true,
+    "date": "2025-06-25"
+  },
+  {
+    "title": "Cultural Night at Vidyatama Hostel",
+    "body": "Annual cultural night celebration will be held on July 5th at 7 PM in the hostel auditorium.",
+    "type": "event",
+    "important": false,
+    "date": "2025-06-20"
+  }
+]

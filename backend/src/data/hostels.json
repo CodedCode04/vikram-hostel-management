@@ -1,0 +1,586 @@
+[
+  {
+    "slug": "sandipini",
+    "name": "Sandipini Boys Hostel",
+    "nameHi": "सांदीपनि छात्रावास",
+    "type": "boys",
+    "beds": 200,
+    "established": "1995",
+    "description": "One of the premier hostels of Vikram University, Sandipini Boys Hostel provides excellent accommodation with modern facilities. Named after the ancient sage Sandipini, this hostel maintains the highest standards of discipline and academic excellence.",
+    "facilities": [
+      "Wi-Fi Internet",
+      "Common Room with TV",
+      "Reading Room",
+      "Gym Facilities",
+      "Laundry Service",
+      "Water Cooler",
+      "Mess Hall",
+      "Parking Area",
+      "Security 24/7",
+      "Medical First Aid",
+      "Study Tables",
+      "Wardrobe"
+    ],
+    "rules": [
+      "Maintain discipline and follow hostel timings",
+      "No smoking or alcohol consumption",
+      "Keep rooms clean and tidy",
+      "Respect fellow residents",
+      "Follow mess timings strictly",
+      "No unauthorized guests after 9 PM",
+      "Damage to property will be charged",
+      "Report any issues to warden immediately"
+    ],
+    "landmarks": [
+      "Central Library",
+      "Administrative Block",
+      "Sports Complex"
+    ],
+    "address": "University Campus, Ujjain",
+    "status": "active",
+    "reservedFor": null,
+    "photos": [
+      "/media/sandipini-1.webp"
+    ],
+    "fees": {
+      "annual": 9600,
+      "deposit": 5000
+    },
+    "warden": {
+      "name": "Dr. Rajesh Sharma",
+      "phone": "+91 9876543210",
+      "email": "rajesh.sharma@vikramuniv.ac.in"
+    },
+    "mess": {
+      "name": "Sandipini Mess",
+      "mealTypes": [
+        "Vegetarian",
+        "Non-Vegetarian",
+        "Jain"
+      ],
+      "monthlyFee": 2400,
+      "timings": {
+        "breakfast": "7:00 AM - 9:00 AM",
+        "lunch": "12:00 PM - 2:00 PM",
+        "dinner": "7:00 PM - 9:00 PM"
+      },
+      "incharge": "Nitin Mishra",
+      "phone": "9755961451",
+      "photos": [
+        "/media/mess-sandipini-1.webp"
+      ]
+    }
+  },
+  {
+    "slug": "kalidash",
+    "name": "Kalidash Boys Hostel",
+    "nameHi": "कालिदास छात्रावास",
+    "type": "boys",
+    "beds": 180,
+    "established": "1998",
+    "description": "Kalidash Boys Hostel is known for its serene environment and excellent infrastructure. Named after the great poet Kalidasa, this hostel fosters creativity and academic excellence among its residents.",
+    "facilities": [
+      "Wi-Fi Internet",
+      "Air Conditioned Common Room",
+      "Library",
+      "Sports Equipment",
+      "Laundry Service",
+      "Water Purifier",
+      "Cafeteria",
+      "Parking Area",
+      "CCTV Surveillance",
+      "Medical Room",
+      "Study Halls",
+      "Recreation Room"
+    ],
+    "rules": [
+      "Maintain cleanliness in rooms and common areas",
+      "No smoking or drinking allowed",
+      "Respect fellow residents and staff",
+      "Follow mess timings and rules",
+      "Keep noise levels low during study hours",
+      "No unauthorized guests after 9 PM",
+      "Participate in hostel activities",
+      "Report maintenance issues promptly"
+    ],
+    "landmarks": [
+      "Art Gallery",
+      "Botanical Garden",
+      "Faculty Club"
+    ],
+    "address": "University Campus, Ujjain",
+    "status": "active",
+    "reservedFor": null,
+    "photos": [
+      "/media/kalidash-1.webp",
+      "/media/kalidash-2.webp",
+      "/media/kalidash-3.webp"
+    ],
+    "fees": {
+      "annual": 9600,
+      "deposit": 4500
+    },
+    "warden": {
+      "name": "Dr. Priya Verma",
+      "phone": "+91 9876543220",
+      "email": "priya.verma@vikramuniv.ac.in"
+    },
+    "mess": {
+      "name": "Kalidash Mess",
+      "mealTypes": [
+        "Vegetarian",
+        "Non-Vegetarian"
+      ],
+      "monthlyFee": 2000,
+      "timings": {
+        "breakfast": "7:30 AM - 9:30 AM",
+        "lunch": "12:30 PM - 2:30 PM",
+        "dinner": "7:30 PM - 9:30 PM"
+      },
+      "photos": []
+    }
+  },
+  {
+    "slug": "bhartihari",
+    "name": "Bhartihari Boys Hostel",
+    "nameHi": "भर्तृहरि छात्रावास",
+    "type": "boys",
+    "beds": 160,
+    "established": "2000",
+    "description": "Bhartihari Boys Hostel, named after the legendary poet-king Bhartihari, provides a perfect blend of tradition and modernity. The hostel is known for its academic atmosphere and cultural activities.",
+    "facilities": [
+      "High-Speed Wi-Fi",
+      "Digital Common Room",
+      "Computer Lab",
+      "Indoor Games",
+      "Laundry Service",
+      "RO Water System",
+      "Multi-cuisine Mess",
+      "Bicycle Parking",
+      "Biometric Security",
+      "Health Center",
+      "Conference Room",
+      "Music Room"
+    ],
+    "rules": [
+      "Maintain academic focus and discipline",
+      "No substance abuse of any kind",
+      "Participate in cultural activities",
+      "Respect hostel property and facilities",
+      "Follow proper visitor protocols",
+      "Maintain personal hygiene",
+      "Support fellow residents",
+      "Keep hostel premises clean"
+    ],
+    "landmarks": [
+      "Literature Department",
+      "Auditorium",
+      "Cafeteria"
+    ],
+    "address": "University Campus, Ujjain",
+    "status": "active",
+    "reservedFor": null,
+    "photos": [
+      "/media/bhartihari-1.webp",
+      "/media/bhartihari-2.webp",
+      "/media/bhartihari-3.webp"
+    ],
+    "fees": {
+      "annual": 9600,
+      "deposit": 4800
+    },
+    "warden": {
+      "name": "Dr. Sanjay Tiwari",
+      "phone": "+91 9876543230",
+      "email": "sanjay.tiwari@vikramuniv.ac.in"
+    },
+    "mess": {
+      "name": "Bhartihari Mess",
+      "mealTypes": [
+        "Vegetarian",
+        "Non-Vegetarian",
+        "South Indian"
+      ],
+      "monthlyFee": 2000,
+      "timings": {
+        "breakfast": "7:00 AM - 9:00 AM",
+        "lunch": "12:00 PM - 2:00 PM",
+        "dinner": "7:00 PM - 9:00 PM"
+      },
+      "photos": []
+    }
+  },
+  {
+    "slug": "shaligram-tomar",
+    "name": "Shaligram Tomar Boys Hostel",
+    "nameHi": "शालिग्राम तोमर छात्रावास",
+    "type": "boys",
+    "beds": 170,
+    "established": "2003",
+    "description": "Shaligram Tomar Boys Hostel is a modern facility named after the brave warrior Shaligram Tomar. The hostel emphasizes leadership qualities and all-round development of its residents.",
+    "facilities": [
+      "Premium Wi-Fi",
+      "Smart Common Room",
+      "Fitness Center",
+      "Outdoor Sports",
+      "Professional Laundry",
+      "Filtered Water",
+      "Gourmet Mess",
+      "Covered Parking",
+      "Advanced Security",
+      "Wellness Center",
+      "Seminar Hall",
+      "Gaming Zone"
+    ],
+    "rules": [
+      "Develop leadership and teamwork skills",
+      "Maintain high standards of conduct",
+      "Participate in community service",
+      "Respect diversity and inclusion",
+      "Follow sustainable practices",
+      "Engage in skill development",
+      "Promote healthy competition",
+      "Support hostel traditions"
+    ],
+    "landmarks": [
+      "Leadership Center",
+      "Innovation Hub",
+      "Sports Stadium"
+    ],
+    "address": "University Campus, Ujjain",
+    "status": "active",
+    "reservedFor": null,
+    "photos": [
+      "/media/shaligram-tomar-1.webp",
+      "/media/shaligram-tomar-2.webp",
+      "/media/shaligram-tomar-3.webp",
+      "/media/shaligram-tomar-4.webp",
+      "/media/shaligram-tomar-5.webp"
+    ],
+    "fees": {
+      "annual": 9600,
+      "deposit": 5100
+    },
+    "warden": {
+      "name": "Dr. Amit Gupta",
+      "phone": "+91 9876543240",
+      "email": "amit.gupta@vikramuniv.ac.in"
+    },
+    "mess": {
+      "name": "Shaligram Tomar Mess",
+      "mealTypes": [
+        "Vegetarian",
+        "Non-Vegetarian",
+        "Continental"
+      ],
+      "monthlyFee": 2000,
+      "timings": {
+        "breakfast": "7:00 AM - 9:00 AM",
+        "lunch": "12:00 PM - 2:00 PM",
+        "dinner": "7:00 PM - 9:00 PM"
+      },
+      "incharge": "Rohit Malviya",
+      "phone": "9753754771",
+      "photos": [
+        "/media/mess-shaligram-1.webp",
+        "/media/mess-shaligram-2.webp",
+        "/media/mess-shaligram-3.webp"
+      ]
+    }
+  },
+  {
+    "slug": "baba-saheb-ambedkar",
+    "name": "Baba Saheb Ambedkar Boys Hostel",
+    "nameHi": "बाबा साहेब अंबेडकर छात्रावास",
+    "type": "boys",
+    "beds": 150,
+    "established": "2010",
+    "description": "Baba Saheb Ambedkar Boys Hostel is an autonomous hostel exclusively for SC/ST students. Named after Dr. B.R. Ambedkar, this hostel focuses on educational empowerment and social justice, providing special support and facilities for reserved category students.",
+    "facilities": [
+      "Dedicated Wi-Fi",
+      "Study Support Center",
+      "Coaching Classes",
+      "Counseling Services",
+      "Free Laundry",
+      "Subsidized Mess",
+      "Career Guidance",
+      "Scholarship Desk",
+      "Mentorship Program",
+      "Skill Development",
+      "Cultural Programs",
+      "Academic Support"
+    ],
+    "rules": [
+      "Maintain academic excellence",
+      "Support fellow community members",
+      "Participate in awareness programs",
+      "Promote social justice and equality",
+      "Engage in educational activities",
+      "Respect cultural diversity",
+      "Follow hostel guidelines",
+      "Contribute to community development"
+    ],
+    "landmarks": [
+      "Social Justice Center",
+      "Scholarship Office",
+      "Counseling Center"
+    ],
+    "address": "University Campus, Ujjain",
+    "status": "active",
+    "reservedFor": "SC/ST",
+    "photos": [
+      "/media/baba-saheb-ambedkar-1.webp"
+    ],
+    "fees": {
+      "annual": 0,
+      "deposit": 2000
+    },
+    "warden": {
+      "name": "Dr. Kailash Meena",
+      "phone": "+91 9876543250",
+      "email": "kailash.meena@vikramuniv.ac.in"
+    },
+    "mess": {
+      "name": "Baba Saheb Ambedkar Mess",
+      "mealTypes": [
+        "Vegetarian",
+        "Non-Vegetarian",
+        "Special Diet"
+      ],
+      "monthlyFee": 2000,
+      "timings": {
+        "breakfast": "7:00 AM - 9:00 AM",
+        "lunch": "12:00 PM - 2:00 PM",
+        "dinner": "7:00 PM - 9:00 PM"
+      },
+      "photos": []
+    }
+  },
+  {
+    "slug": "jawaharlal-nehru",
+    "name": "Jawaharlal Nehru Boys Hostel",
+    "nameHi": "जवाहरलाल नेहरू छात्रावास",
+    "type": "boys",
+    "beds": 180,
+    "established": "2020",
+    "description": "Jawaharlal Nehru Boys Hostel is one of the newest and most modern accommodation facilities at Vikram University. Named after India's first Prime Minister, this hostel embodies the spirit of unity, progress, and modern education. With state-of-the-art facilities and contemporary infrastructure, it provides an excellent living environment for students. Currently closed for maintenance and upgrades.",
+    "facilities": [
+      "Wi-Fi Internet",
+      "Air Conditioned Common Areas",
+      "Modern Gym",
+      "Digital Library",
+      "Recreation Hall",
+      "Laundry Service",
+      "Water Purification System",
+      "Mess Hall",
+      "Secure Parking",
+      "24/7 Security",
+      "Medical Facility",
+      "Study Rooms",
+      "Gaming Zone",
+      "Solar Power System",
+      "CCTV Surveillance"
+    ],
+    "rules": [
+      "Maintain discipline and order",
+      "Follow prescribed entry/exit timings",
+      "Keep rooms and common areas clean",
+      "No unauthorized guests allowed",
+      "Respect fellow residents",
+      "Participate in hostel activities",
+      "Follow environmental guidelines",
+      "Report any issues to authorities"
+    ],
+    "landmarks": [
+      "New Academic Block",
+      "Sports Complex",
+      "IT Center",
+      "Conference Hall"
+    ],
+    "address": "University Campus, Ujjain",
+    "status": "closed",
+    "reservedFor": null,
+    "photos": [
+      "/media/jawaharlal-nehru-1.webp",
+      "/media/jawaharlal-nehru-2.webp",
+      "/media/jawaharlal-nehru-3.webp",
+      "/media/jawaharlal-nehru-4.webp"
+    ],
+    "fees": {
+      "annual": 10000,
+      "deposit": 3000
+    },
+    "warden": {
+      "name": "Dr. Vikash Kumar",
+      "phone": "+91 9876543260",
+      "email": "vikash.kumar@vikramuniv.ac.in"
+    },
+    "mess": {
+      "name": "Nehru Mess",
+      "mealTypes": [
+        "Vegetarian",
+        "Non-Vegetarian",
+        "Jain",
+        "Special Diet"
+      ],
+      "monthlyFee": 2200,
+      "timings": {
+        "breakfast": "7:00 AM - 9:00 AM",
+        "lunch": "12:00 PM - 2:00 PM",
+        "dinner": "7:00 PM - 9:00 PM"
+      },
+      "photos": []
+    }
+  },
+  {
+    "slug": "vidyatama",
+    "name": "Vidyatama Girls Hostel",
+    "nameHi": "विद्योत्तमा छात्रावास",
+    "type": "girls",
+    "beds": 250,
+    "established": "1992",
+    "description": "Vidyatama Girls Hostel is the flagship accommodation for female students at Vikram University. Named after the concept of knowledge and wisdom, it provides a safe, secure, and nurturing environment for academic and personal growth.",
+    "facilities": [
+      "Ladies Only Wi-Fi",
+      "Women-Centric Library",
+      "Fitness & Yoga Center",
+      "Self-Defense Training",
+      "Professional Laundry",
+      "Purified Water System",
+      "Nutritious Mess",
+      "Ladies Parking",
+      "Female Security Staff",
+      "Health & Wellness",
+      "Skill Development",
+      "Cultural Activities"
+    ],
+    "rules": [
+      "Maintain discipline and decorum",
+      "No male visitors in hostel premises",
+      "Follow hostel timings strictly",
+      "Keep rooms and common areas clean",
+      "Respect fellow residents",
+      "No loud music after 9 PM",
+      "Register all visitors",
+      "Report any issues to warden"
+    ],
+    "landmarks": [
+      "Women Studies Center",
+      "Central Library",
+      "Health Center"
+    ],
+    "address": "University Campus, Ujjain",
+    "status": "active",
+    "reservedFor": null,
+    "photos": [
+      "/media/vidyatama-1.webp",
+      "/media/vidyatama-2.webp",
+      "/media/vidyatama-3.webp",
+      "/media/vidyatama-4.webp",
+      "/media/vidyatama-5.webp"
+    ],
+    "fees": {
+      "annual": 6000,
+      "deposit": 3000
+    },
+    "warden": {
+      "name": "Dr. Sunita Agarwal",
+      "phone": "+91 9876543260",
+      "email": "sunita.agarwal@vikramuniv.ac.in"
+    },
+    "mess": {
+      "name": "Vidyatama Mess",
+      "mealTypes": [
+        "Vegetarian",
+        "Jain",
+        "South Indian",
+        "North Indian"
+      ],
+      "monthlyFee": 2000,
+      "timings": {
+        "breakfast": "7:00 AM - 9:00 AM",
+        "lunch": "12:00 PM - 2:00 PM",
+        "dinner": "7:00 PM - 9:00 PM"
+      },
+      "incharge": "Priya",
+      "phone": "9407013721",
+      "photos": [
+        "/media/mess-vidyatama-1.webp"
+      ]
+    }
+  },
+  {
+    "slug": "ramabai",
+    "name": "Ramabai Girls Hostel",
+    "nameHi": "रमाबाई छात्रावास",
+    "type": "girls",
+    "beds": 50,
+    "established": "2015",
+    "description": "A boutique hostel named after Ramabai Ranade, providing premium accommodation for female students from SC/ST category. With smaller capacity, it offers personalized care and attention to each resident with special focus on educational empowerment.",
+    "facilities": [
+      "Premium Wi-Fi",
+      "Elegant Common Room",
+      "Private Study Areas",
+      "Yoga Room",
+      "In-house Laundry",
+      "Premium Water System",
+      "Fine Dining Mess",
+      "Reserved Parking",
+      "Advanced Security",
+      "Wellness Center",
+      "Conference Room",
+      "Art & Craft Room"
+    ],
+    "rules": [
+      "Maintain highest standards of conduct",
+      "Respect privacy and personal space",
+      "Follow premium service protocols",
+      "Engage in cultural activities",
+      "Maintain academic excellence",
+      "Use facilities responsibly",
+      "Support community initiatives",
+      "Promote women empowerment"
+    ],
+    "landmarks": [
+      "Premium Guest House",
+      "Conference Center",
+      "Executive Block"
+    ],
+    "address": "University Campus, Ujjain",
+    "status": "active",
+    "reservedFor": "SC/ST",
+    "photos": [
+      "/media/ramabai-1.webp",
+      "/media/ramabai-2.webp",
+      "/media/ramabai-3.webp",
+      "/media/ramabai-4.webp",
+      "/media/ramabai-5.webp",
+      "/media/ramabai-6.webp"
+    ],
+    "fees": {
+      "annual": 5000,
+      "deposit": 2500
+    },
+    "warden": {
+      "name": "Prof. Meera Patel",
+      "phone": "+91 9876543270",
+      "email": "meera.patel@vikramuniv.ac.in"
+    },
+    "mess": {
+      "name": "Ramabai Premium Mess",
+      "mealTypes": [
+        "Vegetarian",
+        "Organic",
+        "International",
+        "Diet Special"
+      ],
+      "monthlyFee": 2000,
+      "timings": {
+        "breakfast": "7:30 AM - 9:30 AM",
+        "lunch": "12:30 PM - 2:30 PM",
+        "dinner": "7:30 PM - 9:30 PM"
+      },
+      "photos": []
+    }
+  }
+]
